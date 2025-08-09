@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AddiDo - Daily Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Tambahan untuk PWA -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1976d2" />
+</head>
+<body>
+  <h1>AddiDo - Daily Task Tracker</h1>
+
+  <div id="status-bar">
+    <div>Token: <span id="token-count">0</span></div>
+    <div>Streak Level: <span id="streak-level">1</span></div>
+  </div>
+
+  <div>
+    <input type="text" id="command-input" placeholder="Masukkan command..." style="width:70%;" />
+    <button id="execute-command">Jalankan Command</button>
+    <button id="reset-data" style="margin-left:10px;">Reset Data</button>
+  </div>
+
+  <div id="task-container"></div>
+
+  <div id="gif-container" style="position: fixed; bottom: 10px; right: 10px; width: 150px; height: 150px; z-index: 9999;"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

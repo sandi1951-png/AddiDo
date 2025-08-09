@@ -1,0 +1,16 @@
+{
+  "name": "AddiDo",
+  "short_name": "AddiDo",
+  "description": "Daily Task Tracker dengan token dan streak",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "icons": [
+    {
+      "src": "icons/AddiDo_icon.png",
+      "sizes": "1080x1080",
+      "type": "image/png"
+    }
+  ]
+}
